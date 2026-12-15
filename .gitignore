@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Large generated data & binary indexes (reproducible via ingest + build_index)
+data/raw/*.htm
+data/raw/*.html
+data/processed/
+data/index/*.db
+data/index/*.db-wal
+data/index/*.db-shm
+data/index/*.index
+data/index/*.npy
+
+# Environment secrets
+.env
